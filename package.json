@@ -1,9 +1,14 @@
 {
   "name": "leos-player",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "scripts": {"start": "node server/index.js"},
-  "dependencies": {"express": "^4.21.2"},
-  "engines": {"node": ">=20"}
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
 }
